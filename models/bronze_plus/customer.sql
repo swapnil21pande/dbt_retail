@@ -27,4 +27,4 @@ where etlbatchid = to_number('{{ batch_id }}')
   and etl_batch_date = to_date(
       left('{{ batch_id }}', 8),
       'YYYYMMDD'
-  )
+  )  
